@@ -10,7 +10,7 @@ Talk, and it types. A local Whisper dictation tool for Windows that works with A
 
 1. Download the zip, right-click it and choose **Extract All**.
 2. Double-click **Setup.bat**,
-3. **pick a model** and **choose whether it starts with Windows (Starts the detection to run. Only runs if you press the hotkeys)**.
+3. **Pick a model** and **choose whether it starts with Windows (Starts the detection to run. Only runs if you press the hotkeys)**.
 
 Setup installs anything missing: Python, AutoHotkey v2, the Visual C++ Runtime, a few Python packages (including [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp), which runs Whisper) and your model.
 
